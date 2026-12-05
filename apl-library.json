@@ -1,0 +1,20 @@
+{
+  "name": "svql",
+  "package": "svql",
+  "version": "1.0.0",
+  "title": "مكتبة svql — مكتبة svql للغة APL للغة APL",
+  "description": "مكتبة svql للغة APL. كلمات عربية للغة APL تلف حزمة svql.",
+  "entry": "svql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "svql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "svql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-svql"
+}
